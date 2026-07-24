@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h2>My Game Profile</h2>
+
+    <button onclick="ShowProfile()">Click me!</button>
+
+    <p id="Player">Player Name:</p>
+    <p id="Score">Score of player:</p>
+    <p id="Badge">Badge of the player:</p>
+    <p id="Star">The number of stars the player got:</p>
+    <p id="Greeting">Words from the player:</p>
+    <p id="Player id">ID of the player:</p>
+    <script>
+        function ShowProfile() {
+let playerScore = 160;
+let badge;
+if (playerScore >= 180) {
+    badge = "Gold";
+    if (playerScore >=145);
+    badge = "Silver";
+    if (playerScore >= 100);
+    badge = "Bronze";
+}
+        }
+        let hour = new date().getHours();
+        let Greeting;
+        if (hour < 12){
+            greeting = "Good Morning"; }
+                if (hour < 17){
+    greeting = "Good Afternon";
+      }  else {
+    greeting = "Good Evening";
+    }
+
+    let star;
+    let count = 0;
+    while (count < 10) {
+        stars = stars + ("*");
+        count = count + 1;
+    }
+    let playerid = null;
+
+
+    document.getElementById("Player").innerHTML = Aiyat;
+     document.getElementById("Score").innerHTML = 160;
+      document.getElementById("Star").innerHTML = stars;
+       document.getElementById("Greeting").innerHTML = greeting;
+        document.getElementById("Player id").innerHTML = null;
+
+    </script>
+</body>
+</html>
